@@ -23,7 +23,7 @@
     "Tutorial"
   ],
   "devDependencies": {
-    "nodemon": "^2.0.1"
+    "nodemon": "^2.0.22"
   },
   "dependencies": {
     "express": "^4.17.1",
